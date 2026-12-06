@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
 import {
   CalendarClock,
   CalendarDays,
@@ -46,7 +45,7 @@ export function Sidebar({
   return (
     <div className="flex h-full flex-col gap-6 p-5">
       <div className="flex items-center gap-2.5 px-1">
-        <Image
+        <img
           src="/icon.png"
           alt=""
           width={36}
